@@ -30,5 +30,6 @@ Limite actuelle : `/refresh` ne révoque pas l’ancien token et peut être rép
 Un compte supprimé est en revanche refusé immédiatement, et le rôle est relu en base à chaque requête.
 
 ## Screens
+<img width="899" height="384" alt="image" src="https://github.com/user-attachments/assets/90a65d46-5638-4a26-8521-4623bb6acbd5" />
 <img width="1250" height="730" alt="login-sequence" src="https://github.com/user-attachments/assets/6dd119c3-ddc8-483f-ac3e-6820bec76ef4" />
 <img width="1000" height="450" alt="filter-chain" src="https://github.com/user-attachments/assets/f7c0d823-38aa-4a65-9534-3d28709470f2" />
